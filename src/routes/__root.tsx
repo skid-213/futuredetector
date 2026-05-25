@@ -72,14 +72,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Future Detector" },
+      { name: "description", content: "Future Detector is an interactive web app that predicts your future." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "Future Detector" },
+      { property: "og:description", content: "Future Detector is an interactive web app that predicts your future." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Future Detector" },
+      { name: "twitter:description", content: "Future Detector is an interactive web app that predicts your future." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/c27b20c9-b0f7-45e3-80ea-55995243b3b2/id-preview-8979a27a--a5e4305b-3bce-445b-b890-351d3494c8af.lovable.app-1779681324876.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/c27b20c9-b0f7-45e3-80ea-55995243b3b2/id-preview-8979a27a--a5e4305b-3bce-445b-b890-351d3494c8af.lovable.app-1779681324876.png" },
     ],
     links: [
       {
